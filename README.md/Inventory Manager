@@ -1,0 +1,65 @@
+# Inventory Manager
+
+A frontend inventory management web app built with React and Vite. It has a login page, a dashboard and an inventory page to manage stock items.
+
+## Features
+
+- Login page
+- Dashboard with an overview of inventory
+- Inventory page to view and manage items
+- Clean, responsive UI
+
+## Tech Stack
+
+- React
+- Vite
+- JavaScript (JSX)
+- CSS
+
+## Project Structure
+
+```
+src/
+ ├── App.jsx
+ ├── main.jsx
+ ├── Login.jsx
+ ├── Dashboard.jsx
+ ├── Inventory.jsx
+ ├── utils.js
+ ├── App.css
+ └── index.css
+```
+
+## How to Run
+
+1. Clone the repo
+   ```
+   git clone https://github.com/VarshiniMakireddi/Inventory-Manager.git
+   ```
+2. Go into the folder
+   ```
+   cd Inventory-Manager
+   ```
+3. Install dependencies
+   ```
+   npm install
+   ```
+4. Start the app
+   ```
+   npm run dev
+   ```
+5. Open the link shown in the terminal (usually http://localhost:5173)
+
+## Screenshots
+
+Add screenshots of the Login, Dashboard and Inventory pages here.
+
+## Future Improvements
+
+- Connect to a backend (Node.js, Express, MongoDB)
+- Add search and filters
+- Add charts for stock analysis
+
+## Author
+
+Varshini Makireddi
